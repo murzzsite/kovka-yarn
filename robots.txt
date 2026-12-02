@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /scripts.html
+Disallow: /outreach.html
+Disallow: /materials.html
+
+Sitemap: https://kovkayarn.ru/sitemap.xml
